@@ -12,8 +12,8 @@ Thanks for your interest in contributing to **ModelLens**.
 6. Open a pull request.
 
 ```bash
-git clone https://github.com/ATLURI0001/ModelLens.git
-cd ModelLens
+git clone https://github.com/AT1URI/Model-Lens.git
+cd Model-Lens
 
 git checkout -b feature/your-feature
 ```
