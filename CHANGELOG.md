@@ -6,7 +6,8 @@ All notable changes to Model-Lens will be documented in this file.
 
 - Documentation baseline: expanded README (architecture, quickstart,
   limitations, upstream Langfuse attribution), fixed stale clone URLs.
-- Added `.github/workflows/ci.yml` (workspace typecheck + ai-gateway Cargo tests).
+- CI workflow (workspace typecheck + ai-gateway Cargo tests) prepared;
+  pending GitHub App Workflows permission to land.
 - Dependabot: removed upstream assignees from the grouped Cargo updates;
   npm/GitHub Actions updates remain intentionally disabled.
 
